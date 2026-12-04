@@ -15,3 +15,4 @@ alias byebye="echo byebye! && sleep 1 && exit"
 export PATH=/home/_wrf_/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/_wrf_/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
 export PATH=/home/_wrf_/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/_wrf_/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
 export PATH=/home/_wrf_/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/_wrf_/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+[[ $- == *i* ]] && exec fish
