@@ -1,0 +1,9 @@
+2026/12/04-14:52:34.770 3393 Reusing MANIFEST /home/wrrf/.config/vesktop/sessionData/Local Storage/leveldb/MANIFEST-000001
+2026/12/04-14:52:34.770 3393 Recovering log #28
+2026/12/04-14:52:34.771 3393 Reusing old log /home/wrrf/.config/vesktop/sessionData/Local Storage/leveldb/000028.log 
+2026/12/04-14:55:58.225 33ba Level-0 table #33: started
+2026/12/04-14:55:58.231 33ba Level-0 table #33: 65546 bytes OK
+2026/12/04-14:55:58.234 33ba Delete type=0 #28
+2026/12/04-15:07:57.267 33ba Level-0 table #35: started
+2026/12/04-15:07:57.274 33ba Level-0 table #35: 60402 bytes OK
+2026/12/04-15:07:57.277 33ba Delete type=0 #32
